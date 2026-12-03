@@ -64,3 +64,4 @@ Run both suites before proposing a change. Never skip or weaken a failing test t
 - If you add an optional MCP extra, keep it optional: the core install must stay offline and dependency-free. A local stdio MCP server is a wrapper around `Ledger`, not a remote service. The registry entry `io.github.qants-labs/mizan` (published manually by `.github/workflows/publish-mcp.yml`) points at the site's remote `/mcp` endpoint by maintainer decision; do not add other remote listings without approval.
 - Do not name a private individual as author in new public metadata. The publisher is QANTS.
 - Public times, when needed, are GMT+2. Do not name a country.
+- Commits use the QANTS machine identity (`QANTS Programmer`, GitHub noreply email). Do not commit with a personal identity.
