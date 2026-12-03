@@ -19,11 +19,14 @@ jobs:
             "name": "io.github.qants-labs/mizan",
             "title": "QANTS Mizan — agent calibration check",
             "description": "QANTS Mizan — does your AI agent know when it doesn't know? Free calibration check, testnet only.",
-            "version": "1.1.1",
-            "websiteUrl": "https://qants-site.qants.workers.dev/mizan",
+            "version": "1.2.0",
+            "websiteUrl": "https://qants.fyi/mizan",
+            "icons": [
+              { "src": "https://qants.fyi/assets/img/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+            ],
             "repository": { "url": "https://github.com/qants-labs/mizan-ledger", "source": "github" },
             "remotes": [
-              { "type": "streamable-http", "url": "https://qants-site.qants.workers.dev/mcp" }
+              { "type": "streamable-http", "url": "https://qants.fyi/mcp" }
             ]
           }
           JSON
