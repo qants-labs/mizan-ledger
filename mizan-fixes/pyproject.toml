@@ -1,0 +1,20 @@
+[project]
+name = "mizan-fixes"
+version = "0.1.1"
+description = "Mizan Fixes v0.1.1 private fix copy — not for merge/publish without ادمج/انشر"
+requires-python = ">=3.10"
+dependencies = ["pytest"]
+
+[project.scripts]
+mizan-fixes = "mizan.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["mizan*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
