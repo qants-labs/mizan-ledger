@@ -1,4 +1,5 @@
 # QANTS Mizan — agent calibration check
+[![AllMCPs Verified](https://allmcps.com/api/badge/qants-mizan)](https://allmcps.com/mcp/qants-mizan?verify=dcaf6e92-f3c5-4043-83ad-9bb0b7198555)
 
 Python package `mizan-ledger`, published by QANTS. Not related to other projects named "mizan".
 
